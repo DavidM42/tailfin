@@ -22,6 +22,8 @@
 
 **Tailfin is a WebGPU flight simulator for the browser.** Follow a ridge in the Swiss Alps, circle a hot spring in Yellowstone or watch Manhattan light up at dusk. Explore 322 destinations, change the weather and take photographs from seven camera views.
 
+Tailfin is built for sightseeing, not flight training. Handling is assisted and the aircraft cannot stall, roll over or crash. See [what Tailfin is and isn't](#what-tailfin-is-and-isnt).
+
 ## First flight
 
 Use desktop Chrome with WebGPU and hardware acceleration, Node.js 22.22+ or 24, and pnpm 12.21.0. Aircraft and sounds are included. Maps stream over the internet as you fly.
@@ -78,6 +80,17 @@ Open **Flight → Shortcuts** to see which controls your aircraft supports. On t
 - **Conditions** · <kbd>M</kbd> changes weather and <kbd>T</kbd> changes time. **Weather & time** lets you soften lightning flashes.
 - **Sound** · Click or press a key to hear the engines. Press <kbd>B</kbd> for music or a live station.
 - **Display** · <kbd>H</kbd> flight information, <kbd>F</kbd> full screen, <kbd>Space</kbd> pause.
+
+## What Tailfin is and isn't
+
+Tailfin is a scenic flight simulator. Real terrain, weather, light and cities come first, and the aircraft are easy to fly. It is not a study-level simulator, and you can't use it to practise real flying.
+
+There is no aerodynamic model. Your stick input sets a target attitude, and the aircraft flies to it. As a result:
+
+- **No stalls or spins.** Airspeed follows the throttle and never drops below the aircraft's cruise range. Climbing doesn't cost speed.
+- **No rolls or loops.** Bank stops at 30° in the SR22T, 25° in the A350 and 31° in the C-17. Pitch stops at 27° nose up and 21° nose down in the SR22T, with less in the jets.
+- **No takeoffs, landings or crashes.** The aircraft always stays at least 65 m above the terrain and below 20 km.
+- **Simplified systems.** Flaps lower the speed range. Landing gear is visual only.
 
 ## Photography
 
